@@ -1,0 +1,54 @@
+public class Project3Group4{
+    // 10th function
+    public static int stringWords (String sentence){
+        int firstSpaceSearch = sentence.indexOf(' ');
+        if(firstSpaceSearch == -1){
+            return 1;
+        }
+        int secondSpaceSearch = sentence.indexOf(' ', firstSpaceSearch + 1);
+        if(secondSpaceSearch == -1){
+            return 2;
+        }else{
+            return 3;
+        }
+    }
+    // 11th function
+    public static int StringWordsCountWithUsersSeprateChoose (String sentence, char separator){
+        int firstSpaceSearch = sentence.indexOf(separator);
+        if(firstSpaceSearch == -1){
+            return 1;
+        }
+        int secondSpaceSearch = sentence.indexOf(separator, firstSpaceSearch + 1);
+        if(secondSpaceSearch == -1){
+            return 2;
+        }else{
+            return 3;
+        }
+    }
+    // 12th function
+    public static void WordCounter3 (String sentence, char separator){
+        int wordsCount;
+        int firstSpaceSearch = sentence.indexOf(separator);
+        if(firstSpaceSearch == -1){
+            System.out.println(sentence);
+        }
+        int secondSpaceSearch = sentence.indexOf(separator, firstSpaceSearch + 1);
+        if(secondSpaceSearch == -1){
+            wordsCount = 2;
+            String firstWord = sentence.substring(0, firstSpaceSearch);
+            String secondWord = sentence.substring(firstSpaceSearch + 1);
+            System.out.println(firstWord);
+            System.out.println(secondWord);
+            
+        }else{
+            wordsCount = 3;
+            String firstWord = sentence.substring(0, firstSpaceSearch);
+            String secondWord = sentence.substring(firstSpaceSearch + 1, secondSpaceSearch);
+            String thirdWord = sentence.substring(secondSpaceSearch + 1);
+            System.out.println(firstWord);
+            System.out.println(secondWord);
+            System.out.println(thirdWord);
+        }
+        
+    }
+}
